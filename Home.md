@@ -28,8 +28,10 @@ Status meetings will occur weekly over the duration of the project during schedu
 
 
 # Timeline and Milestones
-
-
+-Week 4: Identify the architecture design to be used for our application
+-Week 5: Prepare the first few features to be completed during our first sprint
+-Week 9: Have a mid-term demo prepared
+-Week 14: Have a final product and final presentation material ready for final presentations
 
 # Risks
 
