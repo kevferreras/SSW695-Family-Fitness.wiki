@@ -35,6 +35,9 @@ Status meetings will occur weekly over the duration of the project during schedu
 - Week 9: Have a mid-term demo prepared
 - Week 14: Have a final product and final presentation material ready for final presentations
 
+# UML Diagrams
+https://lucid.app/lucidchart/2a3a84cf-9851-4f3a-85eb-6f057a838823/edit?viewport_loc=338%2C-110%2C1021%2C1148%2C0_0&invitationId=inv_55f08469-fe0e-467d-a75f-ad3f311735d7#
+
 # Risks
 - Not having enough time to have a proper requirements gathering process
 - Limited UX experience
