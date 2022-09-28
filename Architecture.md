@@ -13,10 +13,11 @@ Below is the technology stack that we have identified as appropriate for our sol
 
 # Solution Design
 ## Context View
-(screenshot to be inserted)
+![image](https://user-images.githubusercontent.com/63133474/192662444-8fd33ba3-4fbe-4aae-8fec-7c9cb81ec15c.png)
+
 
 ## Container View
-(screenshot to be inserted)
+![image](https://user-images.githubusercontent.com/63133474/192662516-31e3a865-7c8f-42d3-a425-45559c1da060.png)
 
 # Non-Functional Requirements
 ## Availability: 
