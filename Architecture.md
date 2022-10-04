@@ -17,7 +17,8 @@ Below is the technology stack that we have identified as appropriate for our sol
 
 
 ## Container View
-![image](https://user-images.githubusercontent.com/63133474/192662516-31e3a865-7c8f-42d3-a425-45559c1da060.png)
+![image](https://user-images.githubusercontent.com/63133474/193719081-710086f7-d865-4683-8968-9a204eef5510.png)
+
 
 # Non-Functional Requirements
 ## Availability: 
