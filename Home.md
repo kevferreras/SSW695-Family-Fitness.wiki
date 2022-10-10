@@ -40,7 +40,9 @@ https://lucid.app/lucidchart/2a3a84cf-9851-4f3a-85eb-6f057a838823/edit?viewport_
 
 # AWS
 AWS Link: https://us-east-1.console.aws.amazon.com/console/home?nc2=h_ct&region=us-east-1&src=header-signin#
+
 Server IP: ec2-3-83-66-222.compute-1.amazonaws.com
+
 Server IP: 3.83.66.222
 
 Django Port: 8000
