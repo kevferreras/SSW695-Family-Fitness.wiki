@@ -38,6 +38,13 @@ Status meetings will occur weekly over the duration of the project during schedu
 # UML Diagrams
 https://lucid.app/lucidchart/2a3a84cf-9851-4f3a-85eb-6f057a838823/edit?viewport_loc=338%2C-110%2C1021%2C1148%2C0_0&invitationId=inv_55f08469-fe0e-467d-a75f-ad3f311735d7#
 
+# AWS
+AWS Link: https://us-east-1.console.aws.amazon.com/console/home?nc2=h_ct&region=us-east-1&src=header-signin#
+Server IP: ec2-3-83-66-222.compute-1.amazonaws.com
+Django Port: 8000
+
+For SSH into server, PuTTY is recommended.
+
 # Risks
 - Not having enough time to have a proper requirements gathering process
 - Limited UX experience
