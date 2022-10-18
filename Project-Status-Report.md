@@ -29,7 +29,8 @@ The project is in the beginning stages, as we are mid-way through sprint 1. Set 
 The team will continue with the development of the front-end and back-end for the homepage, log in/out, and create new account features.
 
 ## Team Goals for the upcoming week: 
-- Complete all our tasks in our sprint 1 log. Upon completion, our goal is to have the front-end and back-end completed for the log in/out, create new account, & homepage features.
+- Complete frontend to show home page / feed from users after login
+- Complete database setup for all features of app
 
 ## Individual Team Member Status:
 
