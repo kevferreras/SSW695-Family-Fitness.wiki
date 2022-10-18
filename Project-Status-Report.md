@@ -1,5 +1,5 @@
 # Project Family Fitness Status Update
-## MID of Sprint 1
+## END of Sprint 1
 ## Date:  2022-10-05 - 2022-10-19
 ## Major Project Feature Summary:
 
@@ -14,16 +14,16 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Set up AWS | ✅ | 100%  |
-| Set up database | ✅ | 100% |
-| As a user I want to be able to create a new account | 🔶 | 50% |
-| As a user I want to be able to log in and out of my account | 🔶 | 50% |
-| As a user I want to be able to be brought to the homepage when I log in or start the app | 🔶 | 75% |
+| Log into the application | ✅ | 100%  |
+| A homepage that a user is brought to after logging in, that provides a feed of their friend's activities | 🔶 | 50% |
+| Share workout content with friends | ⛔️ | 0% |
+| Create, search, and join different fitness groups | ⛔️ | 0% |
+| Create custom exercises and training plans | ⛔️ | 0% |
 
 
-## Current Project Status Summary:   GREEN / AMBER / RED
+## Current Project Status Summary:   GREEN
 
-The project is in the beggining stages, as we are mid-way through sprint 1. Set up of our frameworks is complete. We are currently working on completing the front-end and back-end work for the log in/out, and create new account features.
+The project is in the beginning stages, as we are mid-way through sprint 1. Set up of our frameworks is complete. We are currently working on completing the front-end and back-end work for the log in/out, and create new account features.
 
 ## Team Status Summary:
 The team will continue with the development of the front-end and back-end for the homepage, log in/out, and create new account features.
@@ -33,31 +33,31 @@ The team will continue with the development of the front-end and back-end for th
 
 ## Individual Team Member Status:
 
-* **Kevin F.**: Worked on setting up Django framework, and maintaining the team's project status report.
+* **Kevin F.**: Working on diagraming a draft homepage layout.
 
-  **Next week:** Continue collaborating to assist in the completion of front-end and back-end work for our log in/out and create new account features.
+  **Next week:** Will continue to work on updating the homepage layout and work with Jinming on implementing the design.
 
 * **Kevin M.**: Worked on AWS server set up.
 
-  **Next week:** Continue collaborating to assist in the completion of front-end and back-end work for our log in/out and create new account features.
+  **Next week:** Will work with Xiaopeng on setting up databases for all features of the app, and implement initial data models.
 
 * **Jinming**: Worked on the front-end for the homepage.
 
-  **Next week:** Continue collaborating to assist in the completion of front-end and back-end work for our log in/out and create new account features.
+  **Next week:** Will work on implementing the updated homepage layout.
 
-* **Harsh**: Worked on the log in/out feature.
+* **Harsh**: Worked on the back-end for the log in/out feature.
 
-  **Next week:** Continue collaborating to assist in the completion of front-end and back-end work for our log in/out and create new account features.
+  **Next week:** Will work on the layout of the log in/out page.
 
 * **Xiaopeng**: Worked along with Harsh and Jinming on the log in/out feature and homepage.
 
-  **Next week:** Continue collaborating to assist in the completion of front-end and back-end work for our log in/out and create new account features.
+  **Next week:** Will work on creating data model prototypes, and setting up databases for all features of the app.
 
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
 
-* Team meetings to plan sprint 1 (ALL) 10/3/2022, 10/8/2022 
+* Team meetings to discuss end of sprint 1 and sprint log for sprint 2 (ALL) 10/16/2022
 
 ## Team Project Decisions:
 * No changes since last week
