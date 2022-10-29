@@ -17,7 +17,7 @@ Below is the technology stack that we have identified as appropriate for our sol
 
 
 ## Container View
-![image](https://user-images.githubusercontent.com/63133474/193719081-710086f7-d865-4683-8968-9a204eef5510.png)
+![Family Fitness UML - Updated Container Diagram](https://user-images.githubusercontent.com/69846819/198846640-1aeab716-036e-43b9-94d6-4bd725221c3c.png)
 
 
 # Non-Functional Requirements
