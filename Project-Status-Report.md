@@ -1,5 +1,5 @@
 # Project Family Fitness Status Update
-## MID of Sprint 2
+## END of Sprint 2
 ## Date:  2022-10-19 - 2022-11-02
 ## Major Project Feature Summary:
 
@@ -23,42 +23,42 @@
 
 ## Current Project Status Summary:   GREEN
 
-The project is in the middle of sprint 2, in which we have completed implementing our log in and home page layouts, and are currently working on implementing our database and database models.
+The project is at the end of sprint 2, in which we have completed implementing our log in and home page layouts, and are currently working on implementing our database and database models.
 
 ## Team Status Summary:
 The team will continue working on implementing our database and database models.
 
 ## Team Goals for the upcoming week: 
-- Complete frontend to show home page / feed from users after login
 - Complete database setup for all features of app
+- Complete test plan
 
 ## Individual Team Member Status:
 
 * **Kevin F.**: Worked on diagraming a draft homepage layout.
 
-  **Next week:** TBD at next meeting.
+  **Next week:** Will work with Harsh on creating the test plan and implementing tests.
 
 * **Kevin M.**: Worked with Xiaopeng to finalizing initial data models and set up database(s) to implement our data models.
 
-  **Next week:** TBD at next meeting.
+  **Next week:** Will work with Xiaopeng on the APIs to get database information to the front end.
 
 * **Jinming**: Worked on implementing unit tests via the React Native framework for front-end.
 
-  **Next week:** TBD at next meeting.
+  **Next week:** Will work on adding to the front end the feature of being able to start a workout and select the type of workout.
 
 * **Harsh**: Worked with Jinming on implementing unit test for the front end and worked with Xiaopeng and Kevin M. in finalizing data models. 
 
-  **Next week:** TBD at next meeting.
+  **Next week:** Will work with Kevin F. on creating the test plan and implementing tests.
 
 * **Xiaopeng**: Worked on finalizing initial data models and setting up database(s) to implement our data models.
 
-  **Next week:** TBD at next meeting.
+  **Next week:** Will work with Kevin M. on the APIs to get database information to the front end.
 
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
 
-* Team meetings to discuss sprint 2 and database models (ALL) 10/19/2022, 10/22/2022
+* Team meetings to discuss: end of sprint 2, demo presentation, and sprint 3 planning (ALL) 10/26/2022, 10/29/2022
 
 ## Team Project Decisions:
 * No changes since last week
