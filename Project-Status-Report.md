@@ -1,6 +1,6 @@
 # Project Family Fitness Status Update
-## END of Sprint 2
-## Date:  2022-10-19 - 2022-11-02
+## MID of Sprint 3
+## Date:  2022-11-02 - 2022-11-16
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -23,42 +23,42 @@
 
 ## Current Project Status Summary:   GREEN
 
-The project is at the end of sprint 2, in which we have completed implementing our log in and home page layouts, and are currently working on implementing our database and database models.
+The project is in the middle of sprint 3, in which we are currently working on developing the API structure to have our front-end interact with our database. We are also working on completing our test plan documentation, as well as, implementing our unit tests. 
 
 ## Team Status Summary:
-The team will continue working on implementing our database and database models.
+The team will continue working on developing our database API structure, and test plan and testing.
 
 ## Team Goals for the upcoming week: 
 - Complete database setup for all features of app
-- Complete test plan
+- Complete test plan and testing
 
 ## Individual Team Member Status:
 
-* **Kevin F.**: Worked on diagraming a draft homepage layout.
+* **Kevin F.**: Worked with Harsh to write unit tests for our backend and outline our test plan.
 
-  **Next week:** Will work with Harsh on creating the test plan and implementing tests.
+  **Next week:** Will work on completing test plan documentation and leverage Travis CI to implement automation.
 
-* **Kevin M.**: Worked with Xiaopeng to finalizing initial data models and set up database(s) to implement our data models.
+* **Kevin M.**: Worked with Xiaopeng on developing the database API structure to have our database interact with our front-end.
 
-  **Next week:** Will work with Xiaopeng on the APIs to get database information to the front end.
+  **Next week:** Will continue to work with Xiaopeng on the APIs to get our database interacting with the front end.
 
-* **Jinming**: Worked on implementing unit tests via the React Native framework for front-end.
+* **Jinming**: Worked on preparing the front end for additional features.
 
-  **Next week:** Will work on adding to the front end the feature of being able to start a workout and select the type of workout.
+  **Next week:** Will work on ensuring the front end properly receives information from our database once the API structure is in place.
 
-* **Harsh**: Worked with Jinming on implementing unit test for the front end and worked with Xiaopeng and Kevin M. in finalizing data models. 
+* **Harsh**: Worked with Kevin F. to write unit tests for our backend and outline our test plan. 
 
-  **Next week:** Will work with Kevin F. on creating the test plan and implementing tests.
+  **Next week:** Will work with Kevin M. and Xiaopeng to assist with the database API structure.
 
-* **Xiaopeng**: Worked on finalizing initial data models and setting up database(s) to implement our data models.
+* **Xiaopeng**: Worked with Kevin M. on developing the database API structure to have our database interact with our front-end.
 
-  **Next week:** Will work with Kevin M. on the APIs to get database information to the front end.
+  **Next week:** Will continue to work with Kevin M. on the APIs to get our database interacting with the front end.
 
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
 
-* Team meetings to discuss: end of sprint 2, demo presentation, and sprint 3 planning (ALL) 10/26/2022, 10/29/2022
+* Team meetings to discuss status of sprint 3 tasks (ALL) 11/5/2022
 
 ## Team Project Decisions:
 * No changes since last week
