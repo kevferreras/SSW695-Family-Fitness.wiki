@@ -14,13 +14,14 @@ Tests will be prioritized based on the following criteria:
 
 # Testing Approach
 _Key Risk(s)_
-* Timing: This project faces the challenge of a condensed timeline, therefore impacting the ability to perform additional testing such as performance, usability, and security.
+* _Timing_: This project faces the challenge of a condensed timeline, therefore impacting the ability to perform additional testing such as performance, usability, and security.
 
 _Pass/Fail Criteria_
 * Each test item will have defined expectations. “Pass” status will be given to a test item if its actual results match the expected results defined by the testers. Conversely, “Fail” status will be given to a test item if the actual results do not match the expected results.
 
 _Entry/Exit Criteria_
-|**Entry Criteria** | **Exit Criteria ** |
+|**Entry Criteria** | **Exit Criteria** |
+| :--|:--|
 | Testing environment and adequate test data is available | 100% of unit tests are executed | 
 | The code that is to be tested compiles successfully | 100% of unit tests passed |
 
@@ -32,7 +33,7 @@ _Testing Tools_
 _Automation Strategy_
 * The automation strategy for our test plan will include leveraging automation tools such as the XUnit Test Harness, and Travis CI for continuous integration and automated builds.
 
-_## Tests to be Performed_
+_Tests to be Performed_
 * _Unit testing_
 * * Methodology: test small parts of the functionality of a method/function
 * * Technique: leverage the XUnit test harness
@@ -41,7 +42,7 @@ _## Tests to be Performed_
 * The application will be determined as ready for final presentation once all major features are implemented, and all unit tests have met their exit criteria.
 
 # Approvals
-* All members of the team should approve the test plan. Members include: 
+* All members of the team should approve the test plan.
 
 
 
