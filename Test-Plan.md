@@ -1,7 +1,7 @@
 # Testing Strategy
 The testing strategy for this project will focus on leveraging unit testing for defect prevention and removal.
 
-The testing team will utilize unit testing to test class methods and functions of the application. Efforts 
+The testing team will utilize unit testing to test class methods, and functions within the application. Efforts 
 will be focused on high-priority, high-risk, and commonly used features and processes.
 
 # Testing Scope
@@ -38,7 +38,7 @@ _Tests to be Performed_
 * * Methodology: test small parts of the functionality of a method/function
 * * Technique: leverage the XUnit test harness
 
-# Application status as final
+# The Application's Readiness for Final Presentation
 * The application will be determined as ready for final presentation once all major features are implemented, and all unit tests have met their exit criteria.
 
 # Approvals
