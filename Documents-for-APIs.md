@@ -1,4 +1,5 @@
-# Get all users' partial attributes from the database # 
+# APIs in workout application #
+## Get all users' partial attributes from the database ## 
 
 ## The input of the route:
 http://localhost:8000/api/allUserFeeds
