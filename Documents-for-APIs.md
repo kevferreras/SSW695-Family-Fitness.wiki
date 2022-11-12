@@ -1,10 +1,10 @@
 # APIs in workout application #
 ## Get all users' partial attributes from the database ## 
 
-### The input of the route:
+### The input of the allUserFeeds:
 http://localhost:8000/api/allUserFeeds
 
-### example for the output: a list of objects
+### The output of allUserFeeds: a list of objects
 ```
 [
     {
