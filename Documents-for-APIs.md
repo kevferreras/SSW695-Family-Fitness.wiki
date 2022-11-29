@@ -57,6 +57,35 @@ http://localhost:8000/api/allUserFeeds
 "gps_coordinates" is a Charfield in Django that accepts data from the location sensor of a cell phone.
 
 
+## Post a User's workout to the database ## 
+
+### Input:
+curl -X POST -d "name=NameOfWorkout&workout_type=Type" http://127.0.0.1:8000/api/logworkout -H 'Authorization: Token 9fc96ad55b2f03ca687ab8fbf643ffbcc4b93d5b'
+
+Input parameters:
+    name = models.CharField('WorkOuts',max_length=30)
+    workout_type = models.CharField(max_length=30)
+    workout_category = models.CharField(max_length=30, blank = True, null = True)
+    workout_intensity = models.IntegerField(blank = True, null = True)
+    workout_duration = models.DurationField(blank = True, null = True)
+    start_time = models.DateTimeField(blank = True, null = True) # YYYY-MM-DD HH:MM
+    end_time = models.DateTimeField(blank = True, null = True) # YYYY-MM-DD HH:MM
+    total_distance = models.IntegerField(blank = True, null = True)
+    gps_coordinates = models.CharField(max_length=30,blank = True, null = True)
+    workout_account: Set by authenticating the token, if token cannot be authenticated then Null
+    workout_tags = models.ManyToManyField(Tags, blank = True)
+
+### The output of logworkout is the list of entered objects returned:
+
 Could be modified in a more modular way for incoming APIs.
 
 all data is in the development database SQLite, updated and shared before the production phase.
+
+"name":"RunningWorkout",
+"workout_type":"Running",
+"workout_intensity":null,
+"workout_duration":null,
+"start_time":null,
+"end_time":null,
+"total_distance":null,
+"gps_coordinates"
