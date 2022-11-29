@@ -65,6 +65,7 @@ curl -X POST -d "name=NameOfWorkout&workout_type=Type" http://127.0.0.1:8000/api
 
 
 Input parameters:
+'''
     name = models.CharField('WorkOuts',max_length=30)
     workout_type = models.CharField(max_length=30)
     workout_category = models.CharField(max_length=30, blank = True, null = True)
@@ -83,6 +84,7 @@ Could be modified in a more modular way for incoming APIs.
 
 all data is in the development database SQLite, updated and shared before the production phase.
 
+'''
 "name":"RunningWorkout",
 "workout_type":"Running",
 "workout_intensity":null,
