@@ -62,7 +62,8 @@ http://localhost:8000/api/allUserFeeds
 ### Input:
 '''
 curl -X POST -d "name=NameOfWorkout&workout_type=Type" http://127.0.0.1:8000/api/logworkout -H 'Authorization: Token 9fc96ad55b2f03ca687ab8fbf643ffbcc4b93d5b'
-'''
+
+
 Input parameters:
     name = models.CharField('WorkOuts',max_length=30)
     workout_type = models.CharField(max_length=30)
