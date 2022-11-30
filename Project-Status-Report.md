@@ -26,7 +26,7 @@
 The project is at the end of sprint 4, in which we are continuing work on finishing up the development of the API structure to have our front-end interact with our database. 
 
 ## Team Status Summary:
-The team will continue working on developing our database API structure, and begin work on final presentation and demo
+The team will continue working on finishing our database API structure, and begin work on final presentation and demo
 
 ## Team Goals for the upcoming week: 
 - Create remaining API calls
