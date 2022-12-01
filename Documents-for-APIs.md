@@ -66,17 +66,16 @@ curl -X POST -d "name=NameOfWorkout&workout_type=Type" http://127.0.0.1:8000/api
 
 Input parameters:
 '''
-    name = models.CharField('WorkOuts',max_length=30)
-    workout_type = models.CharField(max_length=30)
-    workout_category = models.CharField(max_length=30, blank = True, null = True)
-    workout_intensity = models.IntegerField(blank = True, null = True)
-    workout_duration = models.DurationField(blank = True, null = True)
+    name = models.CharField('WorkOut Name',max_length=30) # name / description of workout
+    workout_type = models.CharField(max_length=30) # type of sport (running, football, tennis, etc)
+    workout_intensity = models.IntegerField(blank = True, null = True) # intensity of workout (1-5) 5 is highest
+    workout_duration = models.DurationField(blank = True, null = True) 
     start_time = models.DateTimeField(blank = True, null = True) # YYYY-MM-DD HH:MM
     end_time = models.DateTimeField(blank = True, null = True) # YYYY-MM-DD HH:MM
-    total_distance = models.IntegerField(blank = True, null = True)
-    gps_coordinates = models.CharField(max_length=30,blank = True, null = True)
+    total_distance = models.IntegerField(blank = True, null = True) # distance in miles
+    gps_coordinates = models.CharField(blank = True, null = True) # list of gps coordinates
     workout_account: Set by authenticating the token, if token cannot be authenticated then Null
-    workout_tags = models.ManyToManyField(Tags, blank = True)
+'''
 
 ### The output of logworkout is the list of entered objects returned:
 
