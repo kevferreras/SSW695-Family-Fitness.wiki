@@ -60,12 +60,12 @@ http://localhost:8000/api/allUserFeeds
 ## Post a User's workout to the database ## 
 
 ### Input:
-'''
+```
 curl -X POST -d "name=NameOfWorkout&workout_type=Type" http://127.0.0.1:8000/api/logworkout -H 'Authorization: Token 9fc96ad55b2f03ca687ab8fbf643ffbcc4b93d5b'
-
+```
 
 Input parameters:
-'''
+```
     name = models.CharField('WorkOut Name',max_length=30) # name / description of workout
     workout_type = models.CharField(max_length=30) # type of sport (running, football, tennis, etc)
     workout_intensity = models.IntegerField(blank = True, null = True) # intensity of workout (1-5) 5 is highest
@@ -75,7 +75,7 @@ Input parameters:
     total_distance = models.IntegerField(blank = True, null = True) # distance in miles
     gps_coordinates = models.CharField(blank = True, null = True) # list of gps coordinates
     workout_account: Set by authenticating the token, if token cannot be authenticated then Null
-'''
+```
 
 ### The output of logworkout is the list of entered objects returned:
 
@@ -83,7 +83,7 @@ Could be modified in a more modular way for incoming APIs.
 
 all data is in the development database SQLite, updated and shared before the production phase.
 
-'''
+```
 "name":"RunningWorkout",
 "workout_type":"Running",
 "workout_intensity":null,
@@ -92,3 +92,4 @@ all data is in the development database SQLite, updated and shared before the pr
 "end_time":null,
 "total_distance":null,
 "gps_coordinates"
+```
