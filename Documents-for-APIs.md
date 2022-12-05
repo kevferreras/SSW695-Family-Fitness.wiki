@@ -96,7 +96,7 @@ all data is in the development database SQLite, updated and shared before the pr
 
 ## create and get groups API ##
 ### The input of the creategetgroup:
-1.using the "POST" request
+### 1.using the "POST" request
 http://ec2-54-161-61-21.compute-1.amazonaws.com:8000/api/creategetgroup
 
 don't forget to add authentication info in header
@@ -109,7 +109,7 @@ output:
     "group_description": ""
 }
 ```
-2.using the "GET" request:
+### 2.using the "GET" request:
 http://ec2-54-161-61-21.compute-1.amazonaws.com:8000/api/creategetgroup
 
 output:
