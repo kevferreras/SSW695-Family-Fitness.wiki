@@ -93,3 +93,42 @@ all data is in the development database SQLite, updated and shared before the pr
 "total_distance":null,
 "gps_coordinates"
 ```
+
+## create and get groups API ##
+### The input of the creategetgroup:
+1.using the "POST" request
+http://ec2-54-161-61-21.compute-1.amazonaws.com:8000/api/creategetgroup
+
+don't forget to add authentication info in header
+
+output:
+```
+{
+    "name": "",
+    "member": 3,
+    "group_description": ""
+}
+```
+2.using the "GET" request:
+http://ec2-54-161-61-21.compute-1.amazonaws.com:8000/api/creategetgroup
+
+output:
+```
+[    {
+        "name": "",
+        "member": 3,
+        "group_description": ""
+    },
+    {
+        "name": "newGroup",
+        "member": 4,
+        "group_description": ""
+    },
+    {
+        "name": "newGroup",
+        "member": 4,
+        "group_description": "newgroup created by test1"
+    }
+]
+```
+ 
