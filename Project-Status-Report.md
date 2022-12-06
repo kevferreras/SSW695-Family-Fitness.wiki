@@ -15,9 +15,9 @@
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Log into the application | ✅ | 100%  |
-| A homepage that a user is brought to after logging in, that provides a feed of their friend's activities | 🔶 | 90% |
-| Share workout content with friends | 🔶 | 90% |
-| Create, search, and join different fitness groups | ⛔️ | 20% |
+| A homepage that a user is brought to after logging in, that provides a feed of their friend's activities | ✅ | 100% |
+| Share workout content with friends | ✅ | 100% |
+| Create, search, and join different fitness groups | 🔶 | 90% |
 | Create custom exercises and training plans | ⛔️ | 0% |
 
 
