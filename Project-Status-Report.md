@@ -1,5 +1,5 @@
 # Project Family Fitness Status Update
-## MID of Sprint 4
+## END of Sprint 4
 ## Date:  2022-11-16 - 2022-12-7
 ## Major Project Feature Summary:
 
@@ -23,44 +23,44 @@
 
 ## Current Project Status Summary:   GREEN
 
-The project is at the end of sprint 4, in which we are continuing work on finishing up the development of the API structure to have our front-end interact with our database. 
+The project is at the end of sprint 4, in which we are finalizing our work on finishing up the development of the API structure to have our front-end interact with our database. Additionally, we are preparing our final presentation deck and our demo.
 
 ## Team Status Summary:
-The team will continue working on finishing our database API structure, and begin work on final presentation and demo
+The team will continue working on finishing our database API structure, and on final presentation and demo
 
 ## Team Goals for the upcoming week: 
 - Create remaining API calls
 - Finalize "post workout" feature
-- Implement "fitness groups" feature
+- Finalize "fitness groups" feature
 - Complete final presentation deck
 
 ## Individual Team Member Status:
 
-* **Kevin F.**: Worked with Harsh to write unit tests for our backend and outline our test plan.
+* **Kevin F.**: Worked on preparing the final presentation deck.
 
-  **Next week:** Will work on preparing the final presentation deck.
+  **Next week:** (Not applicable - end of course)
 
-* **Kevin M.**: Worked with Xiaopeng on developing the database API structure to have our database interact with our front-end.
+* **Kevin M.**: Worked with Xiaopeng to finalize the application's "post workout" and "fitness group" features.
 
-  **Next week:** Will continue to work with Xiaopeng to finalize the application's "post workout" and "fitness group" features.
+  **Next week:** (Not applicable - end of course)
 
-* **Jinming**: Worked on preparing the front end for additional features.
+* **Jinming**: Worked on ensuring that the front end properly receives information from our database for the "post workout" and "fitness groups" features.
 
-  **Next week:** Will continue working on ensuring that the front end properly receives information from our database for the "post workout" and "fitness groups" features.
+  **Next week:** (Not applicable - end of course)
 
-* **Harsh**: Worked with Kevin F. to write unit tests for our backend and outline our test plan. 
+* **Harsh**: Worked with Kevin M. and Xiaopeng to finalize the application's "post workout" and "fitness group" features. 
 
-  **Next week:** Will work with Kevin M. and Xiaopeng to implement the application's "post workout" and "fitness group" features.
+  **Next week:** (Not applicable - end of course)
 
-* **Xiaopeng**: Worked with Kevin M. on developing the database API structure to have our database interact with our front-end.
+* **Xiaopeng**: Worked with Kevin M. to finalize the application's "post workout" and "fitness groups" features.
 
-  **Next week:** Will continue to work with Kevin M. to finalize the application's "post workout" and "fitness groups" features.
+  **Next week:** (Not applicable - end of course)
 
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
 
-* Team meetings to discuss status of sprint 4 tasks and final presentation (ALL) 11/28/2022
+* Team meetings to discuss status of sprint 4 tasks and final presentation (ALL) 12/3/2022, 12/5/2022, 12/6/2022
 
 ## Team Project Decisions:
 * No changes since last week
